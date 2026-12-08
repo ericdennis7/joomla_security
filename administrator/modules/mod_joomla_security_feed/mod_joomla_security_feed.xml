@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="4.0" method="upgrade" client="administrator">
+    <name>mod_joomla_security_feed</name>
+    <author>Generated</author>
+    <version>1.0.0</version>
+    <description>Administrator module to display latest Joomla Security Centre RSS items.</description>
+    <files>
+        <filename module="mod_joomla_security_feed">mod_joomla_security_feed.php</filename>
+        <filename>helper.php</filename>
+        <folder>tmpl</folder>
+    </files>
+    <administration>
+        <menu>Extensions</menu>
+    </administration>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="feed_url" type="text" default="https://developer.joomla.org/security-centre.feed?type=rss" label="Feed URL" description="URL of the RSS feed" />
+                <field name="count" type="number" default="3" label="Count" description="Number of items to show" />
+            </fieldset>
+        </fields>
+    </config>
+</extension>
